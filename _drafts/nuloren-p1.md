@@ -7,3 +7,10 @@ This is some homebrew Warhammer: Age of Sigmar lore I've been meaning to write d
 ## The Vardenfold
 
 The Free City of Nuloren lies in a region of Ghyran known as the Vardenfold. It is much like any other healthy piece of the realm: green, dense and vicious in its vitality. It is a long voyage by air or sea from the Everspring Swathe, with no known realmgates connecting it directly to that area.
+
+The Vardenfold is bordered to the East by the Greenwave Bay, whose jade waters teem with bioluminescent life. Countless islands dot the Bay, playing host to all manner of mysteries and miscreants.
+
+Across the Bay sits the Ostenweald, a dour region.
+
+Northwards, the verdant forests of the Vardenfold gives way to darker, deeper vales -- the Gloomwood, into which the Greenwave Bay tapers and becomes the Firth of Gloom. This is a lawless land, ruled over by a tenuous alliance of grots. Between the mighty boughs of titanic trees, Spiderfang stalktribes mark their territory with miles upon miles of webbing. Down amongst the roots Moonclan loonbosses and shamans vie for supremacy, while deeper still in dank caverns below dwell troggoths. The Gloomwood is full of hidden secrets, from ancient ruins to realmgates. Predatory mists drift through from some uncharted gateway to the Realm of Beasts. 
+
