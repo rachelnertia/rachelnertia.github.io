@@ -16,6 +16,7 @@ Just painted up Zikkit's Tunnelpack from [Warhammer Underworlds: Embergard](http
 I'm starting in on my stash of other Skaven models, beginning with the Clan Eshin models from [Spearhead: City of Ash](https://www.warhammer.com/shop/spearhead-city-of-ash-2026-eng) and then moving, at long last, on to the contents of Skaventide, so I used this warband as an opportunity to dial in on how I want my Skaven army to look overall.
 
 ![](/images/2026/05/colour-scheme.png)
+*Colour wheel courtesy of [HTML Color Codes](https://htmlcolorcodes.com/color-wheel/)*
 
 I'm going for a split-complementary with pink as the primary colour, used in various hues and values on clothes and skin. Then the complementary colours are green, erring yellow, for warpstone, gadgets and eyes; and cyan/turquoise/teal, represented as verdigris on armour and metal devices.
 
@@ -37,7 +38,6 @@ Bronze:
 - VMeC Silver edge highlights
 
 ![](/images/2026/05/zikkit-back.jpg)
-*Colour wheel courtesy of [HTML Color Codes](https://htmlcolorcodes.com/color-wheel/)*
 
 Wood:
 
