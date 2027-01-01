@@ -2,7 +2,10 @@
 title: Year in Review
 layout: post
 category: Personal
+tags: [ Rockstar Dismissals, surgery, GTA VI ]
 ---
+
+![](/images/2026/12/tree.png)
 
 My 2026 began in 2025. To be exact, it began at about 9am on Thursday, October 30th, when I checked my phone just before heading to the office. "I might be a bit stressed over the next few days," I said to Kara. "Jordan's just been fired."
 
@@ -22,6 +25,8 @@ Even though it has probably been the most stressful year of my life so far[^2], 
 
 [^2]: My final year of university contained a great deal of stress, due to trying to complete my education and get a job in the games industry while recovering from a bereavement, but that stress was amortized over 2015 and 2016.
 
+![](/images/2026/12/godrays.png)
+
 ## Unemployment and Going Elsewhere
 
 In early January, after our application for 'interim relief' was denied[^3], it was time to truly begin looking for a new job. It was also time for me to step down from my role as a union organizer (and committee Chair) at Rockstar, the end of seven years of activism (of which I do not regret a single day). The job search sucked, quite frankly, but that was to be expected. The games industry has been in recession for a few years now, and Scotland never had a lot going on in the AAA space anyway outside of Rockstar[^4], so it felt like I was casting a net in a shallow pond looking for tuna. In addition, the world of coding has gone/is going through a lot of changes due to the uptake of LLMs, which are finally, like, actually usable tools (for better or worse). As a result, while it is not a settled matter, the role of the programmer is changing/has changed, and applying for work in such an uncertain context felt truly bizarre and, sometimes, frightening. Nevertheless I was helped along by my friends and my fellow firees, who have all been supporting each other in the job quest (we even have our own little jobs board where we share opportunities we find which might be relevant to one or more of us). 
@@ -31,11 +36,15 @@ In the end I got stupidly lucky: an ex-Rockstar colleague saw that I was looking
 [^3]: This would have forced Rockstar to pay our wages while we waited for the final hearing, which, due to case backlogs, could have been over a year away. Fortunately in the end the wait was measured only in months. Ten maddening, massive months.
 [^4]: Apart from Build A Rocket Boy, which was by now deep in its terminal decline.
 
+![](/images/2026/12/summit.png)
+
 My first six months at Elsewhere have been amazing, featuring a great deal of learning new things[^5] and re-learning old ones, getting to know new colleagues (and reunite with a few old ones, too), multiple trips to Poland, and generally, blessedly, not having my anxieties reified re: fitting in, my skills or lack thereof, the judgement of others, etc. To be kicked out of somewhere, sincerely and contemptfully, is one thing. To be caught, sincerely and compassionately, by somewhere else, is another. It's not been a perfect landing: I miss working in an office, I miss my old colleagues, I miss my old *project*, working for Activision still feels like working for the enemy, being under XBOX during its most dramatic period of contraction is a bit scary, and, worst of all, the dismissals have left a trauma in my body that touches everything I do professionally (although I hope desperately this is not obvious to those I work with). There seems to be no relief from it. If it does not heal -- if I cannot heal it -- I do not know what future I can have in the games industry at all, let alone at Elsewhere.
 
 [^5]: Including starting to learn Polish!
 
 The period during which I was unemployed contained a lot of freedom, although less than you'd expect. I could do what I wanted with my day, but "what I wanted" was heavily constrained by the need to save money, look for jobs and chase up applications, and generally take great care of myself. There was also plenty of union and legal business to get on with. If I could have the time back, without the pressure, that would be ideal.
+
+![](/images/2026/12/tree2.png)
 
 ## Love Etcetera
 
@@ -49,6 +58,8 @@ I now find myself dating two women, who are also dating each other; and not only
 
 2026 allowed me to explore parts of myself that had lain dormant or under-nourished for years, and that has made such a difference to who I am and who I will be going forwards.
 
+![](/images/2026/12/jackdaw.png)
+
 ## The Hearing
 
 In September, after months of preparation, preliminary hearings, speculation and general pulling out of hair, we (my fellow firees and our legal team) finally entered the full hearing of our case against our dismissals. One by one we gave our witness statements, submitted to cross-examination (in some cases, multiple days' of it), and gradually made it out the other side. This was a sometimes grueling, sometimes exhilarating, process. In my case I finished with a strange desire to continue; it turns out being cross-examined can be oddly rewarding when you are telling the truth and have nothing to hide. I found myself wishing I had answered a handful of questions a little differently, but overall had no regrets. All the other claimants did very well, but it doesn't seem like anyone found quite the same perverse joy as I did.
@@ -59,11 +70,7 @@ We then had an awkward wait til mid-November for the closing statements to be he
 
 And now we wait. It could be another two months, if not more, before the judge delivers her verdict. By now I seem to have grown accustomed to waiting, but I do still get anxious about what will happen.
 
-## VI
-
-On November 19th (coincidentally my birthday) GTA VI got released, and to a very warm reception. It was gladdening to see that it had all come together and was meeting its audience so well. I can't quite bring myself to play it, but I am not so bitter as to be unable to appreciate its success and be happy for my former colleagues and everyone else who had a role in it. Perhaps my feelings about it have not been quite as difficult as they could have been because they are yet to be fully tested.
-
-At the end of November we also saw the recognition agreement my ex-colleagues at Rockstar had negotiated go to ballot, and be rejected by about a three-to-one margin. This was of course a disheartening result but not completely demoralizing, and not completely unexpected, either. For the union there is a lot to learn and to crack on with addressing, but also a lot of hope to be derived from the fact that a quarter of the company were willing to give it a punt in spite of the reservations of the other three-quarters. That is their story to tell, however, not mine. Even if it makes me sad to say so.
+![](/images/2026/12/mushrooms.png)
 
 ## Surgery
 
@@ -77,6 +84,14 @@ The results are good. Now I've gotten over the surprise, and what swelling there
 
 [^6]: To the point where a doctor did not believe I'd had surgery two weeks prior when I told him about it.
 
+## VI
+
+On November 19th (coincidentally my birthday) GTA VI got released, and to a very warm reception. I was gladdened to see that it had all come together and was meeting its audience so well. I still can't quite bring myself to play it, but I am not so bitter as to be unable to appreciate its success and be happy for my former colleagues and everyone else who had a role in it. Perhaps my feelings about it have not been quite as difficult as they could have been because they are yet to be fully tested.
+
+At the end of November we also saw the recognition agreement my ex-colleagues at Rockstar had negotiated go to ballot, and be rejected by about a three-to-one margin. This was of course a disheartening result but not completely demoralizing, and not completely unexpected, either. For the union there is a lot to learn and to crack on with addressing, but also a lot of hope to be derived from the fact that a quarter of the company were willing to give it a punt in spite of the reservations of the other three-quarters. That is their story to tell, however, not mine. Even if it makes me sad to say so.
+
+![](/images/2026/12/lennox-castle.png)
+
 ## Deaths in the Family
 
 I mentioned that my granny was dying at the end of 2025. Jacqueline Wardlaw passed away in her sleep in March. I owe her my seasonal [pfeffernusse]({% post_url 2022/2022-01-03-pfeffernusse %}) obsession, a lifelong appreciation of cheese scones (of which I was able to produce a facsimile of hers for her funeral reception), a love of butternut squash soup, an appreciation for well-kept and landscaped gardens, the joy of reading, and an aspiration to handle myself with anything approaching the kind of dignity and gracefulness she could muster even in her latter years. I miss her dearly.
@@ -87,6 +102,8 @@ I did not spend as much time with either of them as I should have liked.
 
 I am now grandparent-less, which feels like another life milestone to add to 2026's pile.
 
+![](/images/2026/12/falls-of-clyde.png)
+
 ## Denouement
 
 In conclusion, 2026 was a land of contrasts. There were horizon-exploding highs and utterly miserable lows; if I experience another year like 2026 in twenty years time it will still have been too soon. My friends and family have been awesome, my enemies have been terrible, the world has continued on its frightening downwards trajectory; but if there's one thing this year has taught me, it is that you have to fall before you can be caught.
@@ -94,3 +111,5 @@ In conclusion, 2026 was a land of contrasts. There were horizon-exploding highs 
 And as I have written this, the sun has risen for its final day of 2026. Behind the barren branches in Newington Cemetery I can see a bank of pink cloud. Its beauty is bittersweet for me -- in 2027 I plan to leave that view behind.
 
 Thanks for reading, and all the best wishes for next year.
+
+![](/images/2026/12/duddingston.png)
